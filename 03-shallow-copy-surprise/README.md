@@ -21,6 +21,11 @@ Oppgaven:
 
 Dette er en bevisst introduksjon til shallow copy og referansetyper, ikke et krav om å implementere deep clone.
 
+**=======**
+I have made two copy1 and copy2
+copy1  it is just a refrence to drones inside DroneVault.
+copy2 it is a new copy of data from drones inside DroneVault.
+
 ## Kjøring
 
 ```bash

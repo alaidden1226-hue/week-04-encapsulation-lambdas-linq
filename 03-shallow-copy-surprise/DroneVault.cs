@@ -4,21 +4,34 @@ public class DroneVault
     public int Count => drones.Count;
 
     public void Add(Drone drone)
+
     {
         drones.Add(drone);
     }
 
-    public List<Drone> GetDrones()
+
+    public List<Drone> GetDronesByReference()
     {
         // TODO: Returner en ny List<Drone> som inneholder samme objekter.
-        return new List<Drone>();
+       
+        return drones;
+    }
+    
+    public List<Drone> GetDronesByCopy()
+    {
+        // TODO: Returner en ny List<Drone> som inneholder samme objekter.
+        return new List<Drone>(drones);
+        
     }
 
     public void PrintAll()
     {
+        
         foreach (Drone drone in drones)
-        {
+        {Console.Write("-");
             Console.WriteLine(drone.Name);
         }
     }
+
+    
 }

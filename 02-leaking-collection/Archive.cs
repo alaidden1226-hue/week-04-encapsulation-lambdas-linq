@@ -9,9 +9,20 @@ public class Archive
         entries.Add(entry);
     }
 
+    public List<string> oldGetEntries()
+    {
+
+        // DESIGNFEIL med vilje: denne lekker den interne listen.
+        
+        return entries;
+       // return new List<string>(entries);
+    }
     public List<string> GetEntries()
     {
+
         // DESIGNFEIL med vilje: denne lekker den interne listen.
-        return entries;
+        
+        
+        return new List<string>(entries);
     }
 }

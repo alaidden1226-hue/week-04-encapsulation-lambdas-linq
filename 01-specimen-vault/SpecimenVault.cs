@@ -4,17 +4,25 @@ public class SpecimenVault
 
     public void Add(string specimen)
     {
-        // TODO
+        specimens.Add(specimen);
     }
 
     public bool Remove(string specimen)
     {
-        // TODO
-        return false;
+        
+        return specimens.Remove(specimen);
     }
 
     public void PrintAll()
     {
         // TODO
+        Console.WriteLine("specimen List:");
+        foreach (string specimen in specimens)
+        {
+            Console.WriteLine(specimen);
+
+        }
+        Console.WriteLine("===========");
+
     }
 }
